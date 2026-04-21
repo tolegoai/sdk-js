@@ -1,0 +1,70 @@
+{
+  "name": "@tolegoai/sdk",
+  "version": "0.1.0",
+  "description": "Official TypeScript SDK for Tolego AI — document intelligence API for business AI assistants.",
+  "keywords": [
+    "tolego",
+    "tolegoai",
+    "ai",
+    "pdf",
+    "document",
+    "knowledge-base",
+    "rag",
+    "sdk",
+    "api-client"
+  ],
+  "homepage": "https://tolegoai.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tolegoai/sdk-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tolegoai/sdk-js/issues",
+    "email": "support@tolegoai.com"
+  },
+  "license": "MIT",
+  "author": "Tolego AI",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf dist"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@vitest/coverage-v8": "^2.1.9",
+    "rimraf": "^6.0.1",
+    "tsup": "^8.3.5",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.9"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "sideEffects": false
+}
